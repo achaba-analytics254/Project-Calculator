@@ -1,0 +1,7 @@
+# Automatically normalize line endings
+* text=auto
+
+# Specific rules (optional)
+*.js   text eol=lf
+*.html text eol=lf
+*.css  text eol=lf

@@ -1,0 +1,80 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: #020018;
+}
+#mainContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#calcContainer{
+    background: #525252;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    max-width: 600px;
+    overflow: hidden;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+#buttonContainer{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 100%;
+    width: 600px;
+    
+    
+}
+#buttonContainer button{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    font-size: 2rem;
+    font-weight: 700;
+    border: none;
+    background: hsl(0, 0%, 21%);
+    color: #fff;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+#buttonContainer button:hover{
+    background: hsl(0, 0%, 40%);
+}
+#buttonContainer button:active{
+    background: hsl(0, 0%, 50%);
+}
+#input{
+    background: #383838;
+    padding: 30px;
+    width: 100%;
+    overflow: hidden;
+    color: #fff;
+    border: 1px solid #cacaca;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: right;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+#input:focus{
+    outline: none;
+}
+#buttonContainer #opsColor{
+    background: rgb(202, 132, 2);
+}
+#buttonContainer #opsColor:hover{
+    background: hsl(46, 96%, 45%);
+}
